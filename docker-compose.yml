@@ -1,9 +1,6 @@
 services:
   atsumeru:
-    image: 
-atsumerudev/atsumeru
-:
-1.1
+    image: atsumerudev/atsumeru:1.1
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
