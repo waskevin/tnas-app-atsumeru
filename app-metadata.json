@@ -1,0 +1,13 @@
+{
+  "name": "Atsumeru",
+  "source": "https://atsumeru.xyz",
+  "docker_image": "atsumerudev/atsumeru:1.1",
+  "version": "1.1",
+  "repository": "https://github.com/waskevin/tnas-app-atsumeru",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Atsumeru container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
