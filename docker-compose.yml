@@ -4,3 +4,11 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+    ports:
+      - "31337"
+    volumes:
+      - ./library:/library
+      - ./config:/app/config
+      - ./database:/app/database
+      - ./cache:/app/cache
+      - ./logs:/app/logs
