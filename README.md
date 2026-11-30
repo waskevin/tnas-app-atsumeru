@@ -1,6 +1,6 @@
 # Atsumeru for TerraMaster TOS
 
-TOS 应用仓库说明：Atsumeru 的容器化部署与应用中心打包准备。
+Atsumeru  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 ## 应用简介
 
@@ -23,7 +23,7 @@ Atsumeru 是一个可在自有 NAS 上运行的容器应用。
 
 ```bash
 docker run -d --name atsumeru --restart unless-stopped -e TZ=Asia/Shanghai \
-  -p 31337:31337 \
+  -p 10189:31337 \
   -v ./library:/library -v ./config:/app/config -v ./database:/app/database \
   -v ./cache:/app/cache -v ./logs:/app/logs \
   atsumerudev/atsumeru:1.1
@@ -43,7 +43,6 @@ docker run -d --name atsumeru --restart unless-stopped -e TZ=Asia/Shanghai \
 - 版本：固定版本标签，变更时更新说明。
 - 权限：默认不使用 privileged 和 host network。
 - 许可证：以 Atsumeru 上游项目许可证为准。
-- 本仓库仅包含 TerraMaster 应用说明与打包准备文件，不代表已提交 TerraMaster 审核。
 
 ## 相关链接
 
@@ -54,5 +53,5 @@ docker run -d --name atsumeru --restart unless-stopped -e TZ=Asia/Shanghai \
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
-- pp-metadata.json：镜像、版本和架构元数据。
+- app-metadata.json：镜像、版本和架构元数据。
 - docker-compose.yml：基础容器启动示例。
